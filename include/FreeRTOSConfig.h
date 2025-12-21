@@ -25,13 +25,12 @@
 #define configTIMER_QUEUE_LENGTH                5
 #define configTIMER_TASK_STACK_DEPTH            ( configMINIMAL_STACK_SIZE * 2 )
 
-/* --- EKLENEN KISIM: ZORUNLU FONKSIYON TANIMLARI --- */
 #define INCLUDE_vTaskPrioritySet                1
 #define INCLUDE_uxTaskPriorityGet               1
 #define INCLUDE_vTaskDelete                     1
 #define INCLUDE_vTaskCleanUpResources           0
 #define INCLUDE_vTaskSuspend                    1
 #define INCLUDE_vTaskDelayUntil                 1
-#define INCLUDE_vTaskDelay                      1  // <-- Hatayı çözen satır bu
+#define INCLUDE_vTaskDelay                      1  
 
-#endif /* FREERTOS_CONFIG_H */
+#endif 
